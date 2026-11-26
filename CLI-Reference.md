@@ -11,7 +11,7 @@
     --format <FORMAT>            csv, tsv, json, jsonl, html, html-vertical, markdown (md) [default: markdown]
     --export <EXPORT>            Write table output to file and compute custody hashes
     --custody <CUSTODY>          Write SHA-256/SHA-512 Merkle CustodyManifest JSON to path
-    --filter <FILTER>            GetNir filter expression (e.g. "name ~ svchost" or "pid > 100")
+    --filter <FILTER>            Tabular filter expression (e.g. "name ~ svchost" or "pid > 100")
     --sort <SORT>                Sort column specification (e.g. "pid:desc" or "~working_set_bytes")
     --limit <LIMIT>              Maximum rows to display/export
     --offline                    Use offline synthetic backends

@@ -1,0 +1,1 @@
+**sys2rust** (`v0.1.0`) • GUAP Ecosystem (`guap.ca`) • 10 Crates • 48 Tools • 70 MCP Endpoints • `guap-kit` Powered • Rust 2024 Edition • Apache-2.0 License • [Repository](https://github.com/adpaolucci/sys2rust)

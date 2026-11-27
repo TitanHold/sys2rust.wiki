@@ -3,7 +3,7 @@
 Welcome to the official documentation hub for **`sys2rust` (`v0.1.0`)** — a **48-tool Windows process/ETW (`proc`), hardware/SMBIOS/ACPI/WMI/services (`hw`), shell/registry/uninstall/COM/privacy (`shell`), and pure-Rust PE32/PE32+/.NET inspection (`pe`) suite**, exposing **70 policy-gated MCP endpoints (`48` read-only + `22` mutating actions)** alongside Dual Native GUIs (`sys2rust-win32` & `sys2rust-iced`).
 
 - **Repository:** <https://github.com/adpaolucci/sys2rust>
-- **Ecosystem Hub:** <https://sys2rust.guap.ca>
+- **Ecosystem Hub:** <https://guap.ca/sys2rust/>
 - **Current Version:** `0.1.0` (`Rust 2024 Edition`, 10 crates, integrated with `guap-kit`)
 - **License:** Apache-2.0
 

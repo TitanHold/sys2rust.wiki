@@ -28,7 +28,7 @@
 - **`hw`** (`10`): `services`, `drivers`, `devices`, `tasks`, `wmi`, `firmware`, `battery`, `codecs`, `timezones`, `special-folders`
 - **`shell`** (`19`): `startup`, `uninstall`, `msi`, `appx`, `legacy-uninst`, `shellex`, `menu`, `menu-new`, `filetypes`, `openwith`, `com`, `url-proto`, `appcompat`, `mui-ver`, `ext-view`, `env-vars`, `desktop-icons`, `taskmgr-ext`, `privacy-audit`
 - **`pe`** (`6`): `exports`, `resources`, `icons`, `dotnet`, `info`, `gac`
-- **`mcp`**: Run or inspect the JSON-RPC 2.0 (`2024-11-05`) `stdio` MCP server (`mcp --tools`)
+- **`mcp`**: Run or inspect the JSON-RPC 2.0 (`2024-11-05`) `stdio` MCP server (`mcp --tools`). For standalone MCP deployments with persistent `RollbackSnapshot` storage, invoke **`sys2rust-mcp`** directly with `--rollback-dir <PATH>` (and bare `--offline`, `--offline <PATH>`, or `--offline-dir <PATH>`, plus `--dry-run-only` / `--allow-mutating`).
 - **`gui`**: Launch the desktop GUI (`sys2rust-win32` native by default, or `--iced`)
 - **`action`**: Execute a registered ActionCommand under policy gates
 - **`list`**: List all 48 tools across `proc`, `hw`, `shell`, and `pe`

@@ -20,7 +20,7 @@
 ---
 
 ### Project Links
-- [Main Repository](https://github.com/adpaolucci/sys2rust)
+- [Main Repository](https://github.com/TitanHold/sys2rust)
 - [Project Hub (`guap.ca`)](https://guap.ca/sys2rust/)
-- [Releases & Checksums](https://github.com/adpaolucci/sys2rust/releases)
-- [Security Advisories](https://github.com/adpaolucci/sys2rust/security)
+- [Releases & Checksums](https://github.com/TitanHold/sys2rust/releases)
+- [Security Advisories](https://github.com/TitanHold/sys2rust/security)

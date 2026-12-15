@@ -1,5 +1,6 @@
 # `sys2rust` Project Wiki
 
+> [!WARNING]
 > **Status: Active Development — Not Ready for Public Use.** This project is under active pre-release development; APIs, CLI flags, schemas, and packaging may change without notice.
 
 Welcome to the official documentation hub for **`sys2rust` (`v0.1.0`)** — a **48-tool Windows process/ETW (`proc`), hardware/SMBIOS/ACPI/WMI/services (`hw`), shell/registry/uninstall/COM/privacy (`shell`), and pure-Rust PE32/PE32+/.NET inspection (`pe`) suite**, exposing **70 policy-gated MCP endpoints (`48` read-only + `22` mutating actions)** alongside Dual Native GUIs (`sys2rust-win32` & `sys2rust-iced`).
